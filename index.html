@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Live Profile Preview</title>
+
+  <!-- CSS File Connect -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Left Side Form -->
+    <div class="form-box">
+
+      <h2>Create Your Profile</h2>
+
+      <!-- Name Input -->
+      <input id="nameInput" type="text" placeholder="Enter your name" />
+
+      <!-- Age Input -->
+      <input id="ageInput" type="number" placeholder="Enter your age" />
+
+      <!-- Bio Input -->
+      <textarea id="bioInput" placeholder="Write your bio"></textarea>
+
+    </div>
+
+    <!-- Right Side Live Preview -->
+    <div class="preview-box">
+
+      <h2>Live Preview</h2>
+
+      <div class="card">
+
+        <!-- Name Preview -->
+        <h3 id="namePreview">Your Name</h3>
+
+        <!-- Age Preview -->
+        <p id="agePreview">Age: 00</p>
+
+        <!-- Bio Preview -->
+        <p id="bioPreview">
+          Your bio will appear here...
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+ 
+  <!-- JavaScript File Connect -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
